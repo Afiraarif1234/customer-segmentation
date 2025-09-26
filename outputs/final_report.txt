@@ -1,0 +1,36 @@
+===== Customer Segmentation Final Report =====
+
+ KMeans Clustering Summary:
+Unnamed: 0 Annual Income (k$) Annual Income (k$).1 Spending Score (1-100) Spending Score (1-100).1
+       NaN               mean                count                   mean                    count
+   Cluster                NaN                  NaN                    NaN                      NaN
+         0               55.3                   81                  49.52                       81
+         1              86.54                   39                  82.13                       39
+         2              25.73                   22                  79.36                       22
+         3               88.2                   35                  17.11                       35
+         4               26.3                   23                  20.91                       23
+
+ KMeans Avg Spending:
+ Cluster  Spending Score (1-100)
+       0                   49.52
+       1                   82.13
+       2                   79.36
+       3                   17.11
+       4                   20.91
+
+ DBSCAN Clustering Summary:
+    Unnamed: 0 Annual Income (k$) Annual Income (k$).1 Spending Score (1-100) Spending Score (1-100).1
+           NaN               mean                count                   mean                    count
+DBSCAN_Cluster                NaN                  NaN                    NaN                      NaN
+            -1             122.75                    8                  46.88                        8
+             0              52.49                  157                   43.1                      157
+             1              82.54                   35                   82.8                       35
+
+ DBSCAN Avg Spending:
+ DBSCAN_Cluster  Spending Score (1-100)
+             -1                   46.88
+              0                   43.10
+              1                   82.80
+
+ Final Insight: KMeans is more suitable for customer segmentation here, because it forms clear, well-separated clusters.
+ However, DBSCAN is useful to detect outliers (noise customers) that don’t fit well into any cluster.

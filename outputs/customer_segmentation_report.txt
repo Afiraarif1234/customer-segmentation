@@ -1,0 +1,36 @@
+Customer Segmentation Report
+==============================
+
+Cluster Analysis:
+
+Cluster 0:
+- Avg Income: 55.30 k$
+- Avg Spending Score: 49.52
+- Size: 81.0
+
+Cluster 1:
+- Avg Income: 86.54 k$
+- Avg Spending Score: 82.13
+- Size: 39.0
+
+Cluster 2:
+- Avg Income: 25.73 k$
+- Avg Spending Score: 79.36
+- Size: 22.0
+
+Cluster 3:
+- Avg Income: 88.20 k$
+- Avg Spending Score: 17.11
+- Size: 35.0
+
+Cluster 4:
+- Avg Income: 26.30 k$
+- Avg Spending Score: 20.91
+- Size: 23.0
+
+Business Insights (General):
+- High income + high spending → Premium customers, best for loyalty programs.
+- Low income + high spending → Impulsive buyers, target with promotions.
+- High income + low spending → Cautious savers, offer value-for-money plans.
+- Moderate income + moderate spending → Average customers, stable group.
+- Low income + low spending → Budget-conscious, focus on affordable products.
